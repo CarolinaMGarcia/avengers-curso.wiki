@@ -1,5 +1,5 @@
 [Home](Home)
 
-[Información](Contact)
+Para mayor informacion, [escribame aqui](Contact)
 
 ### Footer
